@@ -1,0 +1,6 @@
+APK 빌드 상태: 미빌드
+
+이 작업 세션에는 Android SDK, Android build-tools, Gradle이 설치되어 있지 않고 빌드 의존성 다운로드를 위한 외부 네트워크도 사용할 수 없어 APK 컴파일을 실행하지 못했습니다.
+
+이 프로젝트는 Android Studio 또는 포함된 GitHub Actions workflow로 Debug APK를 빌드하도록 구성되어 있습니다.
+빌드가 완료된 설치 파일은 app/build/outputs/apk/debug/app-debug.apk 입니다.

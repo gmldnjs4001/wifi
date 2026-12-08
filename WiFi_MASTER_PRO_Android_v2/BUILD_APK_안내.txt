@@ -1,0 +1,31 @@
+WiFi MASTER PRO v2.0.0 APK 빌드 안내
+
+중요: 이 ZIP은 Android 프로젝트 소스입니다. APK 바이너리는 아직 빌드되지 않았습니다.
+
+가장 쉬운 자동 빌드 방법
+1. 새 GitHub 저장소를 만듭니다. AS FLOW 저장소와 분리해서 사용하세요.
+2. 이 ZIP의 압축을 풉니다.
+3. WiFi_MASTER_PRO_Android_v2 폴더 안의 모든 파일과 숨김 폴더 .github를 GitHub 저장소 최상위에 올립니다.
+4. main 브랜치로 업로드하면 Actions가 자동으로 APK를 만듭니다.
+5. GitHub 저장소의 Actions > Build WiFi MASTER PRO APK > 최신 실행을 엽니다.
+6. 성공한 실행 화면 아래 Artifacts에서 WiFi-MASTER-PRO-APK를 다운로드합니다.
+7. artifact ZIP을 풀고 app-debug.apk를 Android 휴대폰에 설치합니다.
+
+Android Studio 빌드
+1. Android Studio로 WiFi_MASTER_PRO_Android_v2 프로젝트 폴더를 엽니다.
+2. Gradle Sync가 끝나면 Build > Build Bundle(s) / APK(s) > Build APK(s)를 누릅니다.
+3. app/build/outputs/apk/debug/app-debug.apk 파일을 휴대폰에 설치합니다.
+
+첫 실행
+- 위치 권한(정확한 위치)을 허용합니다.
+- Android 13 이상에서는 주변 기기 권한 요청이 함께 표시될 수 있습니다.
+- 휴대폰 Wi-Fi와 위치 서비스를 켭니다.
+- Wi-Fi 정보 메뉴에서 [주변 Wi-Fi 검색]을 누릅니다.
+- 전체 속도 진단을 실행하면 속도 측정과 주변 AP 검색을 동시에 수행합니다.
+
+알아둘 점
+- Android는 주변 Wi-Fi 스캔 횟수를 제한합니다. 앱은 최소 30초 간격으로 검색합니다.
+- 검색이 제한되면 이전 결과를 '최근 결과'로 표시합니다.
+- 속도 측정은 인터넷이 필요하며 Cloudflare 측정 서버에 연결합니다.
+- 진단 기록은 이 앱의 로컬 저장소에 저장됩니다. 웹앱/PWA 또는 다른 휴대폰과 자동 동기화되지 않습니다.
+- 현재 APK 프로젝트는 공유기 설정을 임의로 변경하지 않습니다.
